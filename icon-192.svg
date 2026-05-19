@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#0F6E56"/>
+  <!-- Livre ouvert -->
+  <path d="M40 130 L40 62 Q40 56 46 56 L94 62 L94 130 Z" fill="#E1F5EE" opacity="0.9"/>
+  <path d="M152 130 L152 62 Q152 56 146 56 L98 62 L98 130 Z" fill="#E1F5EE" opacity="0.7"/>
+  <line x1="96" y1="64" x2="96" y2="130" stroke="#1D9E75" stroke-width="2"/>
+  <!-- Flamme lumière -->
+  <path d="M96 20 C96 20 80 38 80 52 C80 62 87 70 96 70 C105 70 112 62 112 52 C112 38 96 20 96 20Z" fill="#EF9F27"/>
+  <path d="M96 32 C96 32 88 44 88 52 C88 58 91.5 63 96 63 C100.5 63 104 58 104 52 C104 44 96 32 96 32Z" fill="#FFF0C0"/>
+  <!-- Texte H -->
+  <text x="96" y="155" font-family="serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="3">HASKE</text>
+</svg>
